@@ -6,7 +6,7 @@ description: The idea behind ERP-LEGA, an independent functional ERP blog.
 ---
 **ERP through a functional lens.**
 
-ERP-LEGA is an independent blog dedicated to exploring the world of Enterprise Resource Planning, with a primary focus on Microsoft Dynamics 365 Business Central.
+ERP-LEGA is an independent blog dedicated to exploring the world of Enterprise Resource Planning, with a primary focus on Dynamics 365 Business Central.
 
 The idea behind ERP-LEGA is simple: to share practical knowledge, functional insights, real-world business scenarios and interesting ERP capabilities that help organizations get more value from their systems.
 
