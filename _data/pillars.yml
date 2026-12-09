@@ -1,0 +1,16 @@
+- name: Learning
+  slug: learning
+  letter: L
+  description: Explore features, practical tips and lesser-known capabilities.
+- name: Execution
+  slug: execution
+  letter: E
+  description: Translate business requirements into effective ERP solutions.
+- name: Guidance
+  slug: guidance
+  letter: G
+  description: Functional perspectives, best practices and lessons learned.
+- name: Automation
+  slug: automation
+  letter: A
+  description: Simplify recurring tasks and improve business processes.

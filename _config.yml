@@ -1,0 +1,23 @@
+title: ERP-LEGA
+description: Practical ERP knowledge and functional insights into Microsoft Dynamics 365 Business Central.
+url: "https://frenato.github.io"
+baseurl: "/erp-lega"
+lang: en
+author: Renato
+permalink: /articles/:title/
+markdown: kramdown
+plugins:
+  - jekyll-feed
+  - jekyll-sitemap
+  - jekyll-seo-tag
+exclude:
+  - README.md
+  - SETUP.md
+  - Gemfile
+  - Gemfile.lock
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post

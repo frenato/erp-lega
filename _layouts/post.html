@@ -1,0 +1,10 @@
+---
+layout: default
+---
+<article class="reading section">
+  <a class="back" href="{{ '/articles/' | relative_url }}">← All articles</a>
+  <header class="article-header"><p class="eyebrow">{{ page.pillar | default: 'Learning' | escape }}{% for tag in page.tags %} / {{ tag | escape }}{% endfor %}</p><h1>{{ page.title | escape }}</h1>{% if page.description %}<p class="lead">{{ page.description | escape }}</p>{% endif %}<p class="meta">By {{ page.author | default: site.author | escape }} · {{ page.date | date: '%d %B %Y' }}{% if page.reading_time %} · {{ page.reading_time }} min read{% endif %}</p></header>
+  {% if page.image %}<img class="article-cover" src="{{ page.image | relative_url }}" alt="{{ page.image_alt | default: '' | escape }}">{% endif %}
+  <div class="prose">{{ content }}</div>
+  <div class="article-end"><strong>ERP-LEGA</strong><p>ERP through a functional lens.</p><a href="{{ '/articles/' | relative_url }}">Explore more articles →</a></div>
+</article>

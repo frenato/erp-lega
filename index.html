@@ -1,0 +1,14 @@
+---
+layout: default
+title: ERP through a functional lens.
+---
+<section class="hero"><div class="wrap hero-inner">
+  <div><p class="eyebrow">THE FUNCTIONAL ERP BLOG</p><h1>ERP through a<br class="desktop-break"> <span>functional lens.</span></h1><p class="lead">Practical insights, real-world business scenarios and functional expertise in Microsoft Dynamics 365 Business Central.</p><div class="actions"><a class="button" href="{{ '/articles/' | relative_url }}">Explore articles <span aria-hidden="true">→</span></a><a class="button secondary" href="{{ '/about/' | relative_url }}">About ERP-LEGA</a></div></div>
+  <img class="hero-mark" src="{{ '/assets/images/erp-lega-icon.svg' | relative_url }}" alt="" aria-hidden="true">
+</div></section>
+<section class="wrap section"><div class="section-heading"><div><p class="eyebrow">THE FOUR PILLARS</p><h2>Explore by perspective</h2></div></div><div class="pillar-grid">
+  {% for pillar in site.data.pillars %}<a class="pillar" href="{{ '/articles/' | relative_url }}#{{ pillar.slug }}"><span class="pillar-letter {{ pillar.slug }}">{{ pillar.letter }}</span><h3>{{ pillar.name }}</h3><p>{{ pillar.description }}</p><span class="pillar-link">Explore {{ pillar.name | downcase }} →</span></a>{% endfor %}
+</div></section>
+<section class="wrap section latest"><div class="section-heading"><div><p class="eyebrow">FROM THE BLOG</p><h2>Latest articles</h2></div><a href="{{ '/articles/' | relative_url }}">All articles →</a></div>
+{% if site.posts.size > 0 %}<div class="post-grid">{% for post in site.posts limit: 6 %}{% include post-card.html post=post %}{% endfor %}</div>{% else %}<div class="empty"><h3>New articles are on the way.</h3><p>ERP-LEGA is getting ready to share practical Business Central knowledge. In the meantime, discover the idea behind the blog.</p><a href="{{ '/about/' | relative_url }}">About ERP-LEGA →</a></div>{% endif %}
+</section>
