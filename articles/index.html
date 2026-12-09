@@ -3,8 +3,13 @@ layout: default
 title: Articles
 permalink: /articles/
 ---
-<div class="wrap section archive"><p class="eyebrow">ERP-LEGA LIBRARY</p><h1>Articles</h1><p class="lead">Explore practical ERP knowledge through the four pillars.</p><nav class="topic-nav" aria-label="Article categories">{% for pillar in site.data.pillars %}<a href="#{{ pillar.slug }}">{{ pillar.name }}</a>{% endfor %}</nav>
-{% for pillar in site.data.pillars %}
-<section class="archive-section" id="{{ pillar.slug }}"><h2>{{ pillar.name }}</h2><p>{{ pillar.description }}</p>{% assign matches = site.posts | where: 'pillar', pillar.name %}{% if matches.size > 0 %}<div class="post-grid">{% for post in matches %}{% include post-card.html post=post %}{% endfor %}</div>{% else %}<p class="meta">Articles coming soon.</p>{% endif %}</section>
-{% endfor %}
+<div class="wrap section archive">
+  <p class="eyebrow">ERP-LEGA LIBRARY</p>
+  <h1>Articles</h1>
+  <p class="lead">Explore practical ERP knowledge, functional insights and real-world business scenarios in Microsoft Dynamics 365 Business Central.</p>
+  {% if site.posts.size > 0 %}
+    <div class="post-grid">{% for post in site.posts %}{% include post-card.html post=post %}{% endfor %}</div>
+  {% else %}
+    <div class="empty"><h2>New articles are on the way.</h2><p>ERP-LEGA is getting ready to share practical Business Central knowledge. In the meantime, discover the idea behind the blog.</p><a href="{{ '/about/' | relative_url }}">About ERP-LEGA →</a></div>
+  {% endif %}
 </div>

@@ -1,7 +1,6 @@
 ---
 title: "Your article title"
 description: "One or two sentences describing the business problem and value."
-pillar: Guidance
 tags: [Finance, Business Central]
 author: Renato
 reading_time: 5
