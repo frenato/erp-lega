@@ -14,7 +14,7 @@ image_alt: "Welcome to ERP-LEGA"
 ERP through a functional lens.
 
 Welcome to my personal blog dedicated to ERP
-and Microsoft Dynamics 365 Business Central.
+and Dynamics 365 Business Central.
 
 ![Connected ERP business processes]({{ '/assets/images/articles/welcome/erp-business-processes.webp' | relative_url }})
 
