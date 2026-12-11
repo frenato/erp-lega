@@ -7,9 +7,6 @@ reading_time: 2
 image: /assets/images/articles/welcome/welcome-cover.webp
 image_alt: "Welcome to ERP-LEGA"
 ---
-
-## Welcome to ERP-LEGA
-
 *Connecting business processes through ERP.*
 ERP through a functional lens.
 
